@@ -1,0 +1,12 @@
+# Expected results, checked by `uv run pytest`.
+# Under [partN.samples], `K = expected` runs that part on samples/K.txt.
+# `aoc submit` records accepted answers as `answer` and wrong ones in `rejected`.
+
+[part1]
+
+[part1.samples]
+# 1 = 
+
+[part2]
+
+[part2.samples]

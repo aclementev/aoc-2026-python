@@ -1,0 +1,29 @@
+# Expected results, checked by `uv run pytest`.
+# Under [partN.samples], `K = expected` runs that part on samples/K.txt.
+# `aoc submit` records accepted answers as `answer` and wrong ones in `rejected`.
+
+[part1]
+
+[part1.samples]
+1 = 1
+2 = 1
+3 = 1
+4 = 1
+5 = 2
+6 = 2
+7 = 2
+8 = 2
+9 = 5
+10 = 30
+
+[part2]
+
+[part2.samples]
+1 = 1
+11 = 1
+12 = 1
+13 = 1
+14 = 6
+15 = 6
+4 = 5
+16 = 196

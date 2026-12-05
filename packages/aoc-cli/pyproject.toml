@@ -1,0 +1,16 @@
+[project]
+name = "aoc-cli"
+version = "0.1.0"
+description = "Fetch, scaffold, run and submit Advent of Code 2026 puzzles"
+requires-python = ">=3.14"
+dependencies = ["aoc", "tomlkit>=0.13"]
+
+[project.scripts]
+aoc = "aoc_cli.main:main"
+
+[tool.uv.sources]
+aoc = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
